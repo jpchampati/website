@@ -5,6 +5,7 @@ Create a website about myself and my lab and update it from time to time
 
 - `index.html`, `research.html`, `publication.html`, `lab.html`, `news.html`: the main pages (plain HTML; edit them directly).
 - `style/`: page styles.
+- `csc230.html`, `csc463.html`, `csc581c.html`: course pages linked from the Teaching list on the homepage, each with a table of lectures and their slides or notes. The files live in the course folders (for example `CSC581C-Online Learning/Lecture notes/`). To add a lecture, upload the file and copy a table row; write spaces in file paths as `%20`.
 - `images/highlights/` and `js/highlights.js`: the Research Highlights carousel at the top of the Research page. To add a highlight, put the figure in `images/highlights/` and copy one `<div class="highlight-slide">` block in `research.html`; arrows, dots, swiping and autoplay turn on automatically once there are two or more slides.
 - `images/`: profile photo and favicon.
 

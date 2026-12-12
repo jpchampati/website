@@ -302,6 +302,64 @@ body.light .highlight-links a:focus {
   background: #754588;
 }
 
+/* Course pages: lecture tables */
+.back-link {
+  margin-bottom: 8px;
+}
+
+.course-meta {
+  color: #555;
+}
+
+.course-table-wrap {
+  overflow-x: auto;
+  margin: 8px 0 20px;
+}
+
+.course-table {
+  width: 100%;
+  border: 1px solid #d7d7d7;
+}
+
+.course-table th,
+.course-table td {
+  padding: 8px 12px;
+  border-bottom: 1px solid #e6e6e6;
+  text-align: left;
+  vertical-align: top;
+}
+
+.course-table thead th {
+  background: #754588;
+  color: white;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.course-table tbody tr:nth-child(odd) {
+  background: white;
+}
+
+.course-table tbody tr:nth-child(even) {
+  background: #f7f5f9;
+}
+
+.course-table td.lecture-num {
+  width: 72px;
+  white-space: nowrap;
+}
+
+.course-table td.file-link {
+  width: 1%;
+  white-space: nowrap;
+}
+
+.course-table .file-size {
+  display: block;
+  font-size: 12px;
+  color: #777;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .highlights-track {
     transition: none;
@@ -336,5 +394,18 @@ body.light .highlight-links a:focus {
 
   .highlights-next {
     right: 4px;
+  }
+
+  .course-table th,
+  .course-table td {
+    padding: 6px 8px;
+  }
+
+  .course-table thead th {
+    white-space: normal;
+  }
+
+  .course-table td.lecture-num {
+    width: auto;
   }
 }
